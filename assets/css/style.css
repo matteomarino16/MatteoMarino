@@ -1901,49 +1901,6 @@ body.light {
   }
 }
 
-/* Manteniamo il vecchio stile per compatibilità */
-.one-div { 
-  position: relative; 
-  height: 250px; 
-  width: 400px; 
-  background-color: rgb(15, 15, 15); 
-  transform-style: preserve-3d; 
-  animation: rot 3s infinite ease; 
-  border-radius: 20px; 
-  box-shadow: 0 0 20px 0px, inset 0 0 40px 0px; 
-  color: white; 
-  transition: 1.5s; 
-  display: none; /* Nascondiamo il vecchio stile */ 
-  justify-content: center; 
-  align-items: center; 
-  margin: 0 auto; 
-} 
-
-.one-div .thumb {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border-radius: 20px;
-  background-size: cover;
-  background-position: center;
-  z-index: -1;
-  opacity: 0.6;
-}
-
-.one-div .thumb.we-engineering { background: url('weengi.jpg'); background-size: cover; background-position: center; }
-.one-div .thumb.quelli-alba { background: url('QDA.jpg'); background-size: cover; background-position: center; }
-.one-div .thumb.natural { background: url('natural.png'); background-size: cover; background-position: center; }
-.one-div .thumb.archi-duca { background: url('archidelduca.jpg'); background-size: cover; background-position: center; }
-.one-div .thumb.nonna-dora { background: url('nonna.jpg'); background-size: cover; background-position: center; }
-
-body.light .one-div {
-  background-color: rgb(240, 240, 240);
-  color: black;
-  box-shadow: 0 0 50px 0px rgba(0,0,0,0.1), inset 0 0 90px 0px rgba(255,255,255,0.5);
-}
-
 /* Accessibilità: riduci animazioni se l’utente lo chiede */
 @media (prefers-reduced-motion: reduce){
   .blob.a,.blob.b,.blob.c,.grain,.star-btn::after{ animation:none !important }
