@@ -15,7 +15,7 @@ Sito statico di [matteomarino.eu](https://matteomarino.eu): portfolio, servizi e
 
 ```bash
 npm install
-npm run build
+npm run build:logo
 ```
 
-Rigenera `assets/js/electric-logo.bundle.js` da `src/`. Su Vercel il comando parte da solo a ogni deploy.
+Rigenera `assets/js/electric-logo.bundle.js` da `src/`. Va lanciato a mano quando modifichi il logo, poi si fa il commit del bundle: Vercel non esegue build e pubblica la cartella così com'è.
