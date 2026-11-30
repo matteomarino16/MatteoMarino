@@ -11,11 +11,15 @@ Sito statico di [matteomarino.eu](https://matteomarino.eu): portfolio, servizi e
 - `assets/video/` – anteprime video dei progetti
 - `src/` – sorgenti del logo animato
 
-## Build
+## Pubblicazione
+
+Il sito è pubblicato con GitHub Pages dal branch `main` (dominio nel file `CNAME`): ogni push va online in un paio di minuti.
+
+## Logo animato
 
 ```bash
 npm install
-npm run build:logo
+npm run build
 ```
 
-Rigenera `assets/js/electric-logo.bundle.js` da `src/`. Va lanciato a mano quando modifichi il logo, poi si fa il commit del bundle: Vercel non esegue build e pubblica la cartella così com'è.
+Rigenera `assets/js/electric-logo.bundle.js` da `src/`. Va lanciato a mano solo quando modifichi il logo, poi si fa il commit del bundle.
