@@ -613,7 +613,7 @@ export function createElectricLogo(container, options = {}) {
   image.src = settings.src || BOLT;
 
   const renderer = new Renderer({
-    dpr: Math.min(window.devicePixelRatio || 1, 2),
+    dpr: Math.min(window.devicePixelRatio || 1, settings.maxDpr || 2),
     alpha: true,
     premultipliedAlpha: true,
     antialias: false
@@ -747,7 +747,7 @@ export function createElectricLogo(container, options = {}) {
   const resize = () => {
     width = Math.max(1, container.clientWidth);
     height = Math.max(1, container.clientHeight);
-    renderer.dpr = Math.min(window.devicePixelRatio || 1, 2, Math.sqrt(PIXEL_BUDGET / (width * height)));
+    renderer.dpr = Math.min(window.devicePixelRatio || 1, settings.maxDpr || 2, Math.sqrt(PIXEL_BUDGET / (width * height)));
     renderer.setSize(width, height);
     uniforms.uResolution.value = [width, height];
   };
@@ -914,8 +914,11 @@ export function createElectricLogo(container, options = {}) {
 
   const onMove = e => {
     const rect = container.getBoundingClientRect();
-    pointer.x = e.clientX - rect.left;
-    pointer.y = e.clientY - rect.top;
+    // il contenitore può essere scalato via CSS (zoom dell'hero): riporta il puntatore alle sue misure reali
+    const sx = rect.width ? container.clientWidth / rect.width : 1;
+    const sy = rect.height ? container.clientHeight / rect.height : 1;
+    pointer.x = (e.clientX - rect.left) * sx;
+    pointer.y = (e.clientY - rect.top) * sy;
     pointer.over = true;
   };
   const onDown = e => {

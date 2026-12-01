@@ -23,6 +23,7 @@
 - [App Mobile](https://matteomarino.eu/#servizi): applicazioni native e cross-platform per iOS e Android.
 - [Gestionali su misura](https://matteomarino.eu/#servizi): gestionali personalizzati per piccole e medie aziende (clienti, ordini, magazzino, appuntamenti), costruiti sui processi dell'azienda.
 - [SEO](https://matteomarino.eu/#servizi): ottimizzazione per i motori di ricerca e per le risposte dei motori AI.
+- [Shopify Partner](https://matteomarino.eu/#shopify): sviluppatore Shopify certificato. Apertura e configurazione di negozi Shopify, temi su misura in Liquid, app e integrazioni, migrazioni da altre piattaforme.
 
 ## Portfolio (siti realizzati)
 
